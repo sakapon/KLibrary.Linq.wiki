@@ -2,4 +2,8 @@
   - Entry Points
   - Type Conversion
 - GroupingHelper
+  - Grouping
 - Pipelines
+  - Do
+  - Execute
+  - Append
