@@ -7,3 +7,5 @@
   - Do
   - Execute
   - Append
+  - Distinct
+  - Segment
